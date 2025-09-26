@@ -17,6 +17,8 @@ on:
 env:
   COMPANY_NAME: "onlyoffice"
   PRODUCT_NAME: "documentserver" 
+  REGISTRY: docker.io
+  IMAGE_NAME: ${{ secrets.DOCKER_HUB_USERNAME }}/documentserver
 
 jobs:
   build:
